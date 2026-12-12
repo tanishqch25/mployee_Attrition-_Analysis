@@ -3,6 +3,7 @@
 **HCL Project 10**
 
 An exploratory HR analytics project examining employee attrition in the IBM HR Attrition Dataset. The work combines Python analysis in a Kaggle Notebook, Oracle SQL table and query artifacts, and a Power BI dashboard. The analysis is descriptive; it does not build a predictive model or establish causes of attrition.
+
 ## Table of Contents
 
 1. [Project Overview](#1-project-overview)
@@ -237,6 +238,4 @@ Open `powerbi/Employee_Attrition_Dashboarddd(final_1).pbix` in Power BI Desktop 
 **Tanishq Choudhary**  
 B.Tech - Computer Science and Engineering (AIML)  
 ABES Engineering College
-#   m p l o y e e _ A t t r i t i o n - _ A n a l y s i s 
- 
- 
+#
