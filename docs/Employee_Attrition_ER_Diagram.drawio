@@ -1,0 +1,16 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="1dK9pXzHTZxsjIC5LVmD">
+    <mxGraphModel dx="1492" dy="771" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ok0iKyZvZDUxG6J3acDn-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;p&gt;EMPLOYEES&lt;/p&gt;&lt;p&gt;PK  EmployeeNumber : NUMBER&lt;/p&gt;&lt;p&gt;Age : NUMBER&lt;br&gt;Gender : VARCHAR2&lt;br&gt;Department : VARCHAR2&lt;br&gt;JobRole : VARCHAR2&lt;br&gt;Attrition : VARCHAR2&lt;br&gt;MonthlyIncome : NUMBER&lt;br&gt;YearsAtCompany : NUMBER&lt;br&gt;YearsInCurrentRole : NUMBER&lt;br&gt;OverTime : VARCHAR2&lt;br&gt;BusinessTravel : VARCHAR2&lt;br&gt;Tenure_Group : VARCHAR2&lt;br&gt;Salary_Group : VARCHAR2&lt;br&gt;Age_Group : VARCHAR2&lt;/p&gt;" vertex="1">
+          <mxGeometry height="314" width="505" as="geometry" />
+        </mxCell>
+        <mxCell id="ok0iKyZvZDUxG6J3acDn-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="&lt;p&gt;Primary Key: EmployeeNumber&lt;/p&gt;&lt;p&gt;The EMPLOYEES table stores employee demographic, job-related, salary, tenure and attrition information.&lt;/p&gt;&lt;p&gt;Each EmployeeNumber uniquely identifies one employee.&lt;/p&gt;" vertex="1">
+          <mxGeometry height="100" width="497" x="4" y="350" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
