@@ -1,0 +1,742 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (Employee Attrition Analysis \055 Data Quality Report)
+/Author (Tanishq Choudhary)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 3
+/Kids [ 4 0 R 10 0 R 12 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F2-0 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 7634
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.980392 .976471 .964706 rg
+n 0 0 612 792 re f*
+.137255 .223529 .356863 rg
+n 0 626 612 166 re f*
+.164706 .615686 .560784 rg
+n 0 626 7 166 re f*
+.913725 .768627 .415686 rg
+BT /F2 8.1 Tf 9.72 TL ET
+BT 1 0 0 1 46 758.9 Tm (HCL PROJECT 10  /  HR ANALYTICS) Tj T* ET
+1 1 1 rg
+BT /F2 25 Tf 30 TL ET
+BT 1 0 0 1 46 718 Tm (Employee Attrition Analysis) Tj T* ET
+1 1 1 rg
+BT /F1 17.5 Tf 21 TL ET
+BT 1 0 0 1 46 691.5 Tm (Data Quality Report) Tj T* ET
+.905882 .92549 .94902 rg
+BT /F1 9.2 Tf 11.04 TL ET
+BT 1 0 0 1 46 658.8 Tm (IBM HR Attrition Dataset  |  Source: 1,470 employee records) Tj T* ET
+.933333 .945098 .960784 rg
+n 46 585 520 23 re f*
+.164706 .615686 .560784 rg
+n 46 585 3 23 re f*
+.137255 .223529 .356863 rg
+BT /F2 8.3 Tf 9.96 TL ET
+BT 1 0 0 1 58 594.3 Tm (AT A GLANCE) Tj T* ET
+1 1 1 rg
+.847059 .866667 .886275 RG
+.6 w
+n 46 497 122.5 78 re B*
+.137255 .223529 .356863 rg
+n 46 571 122.5 4 re f*
+.137255 .223529 .356863 rg
+BT /F2 20.5 Tf 24.6 TL ET
+BT 1 0 0 1 57 541.5 Tm (1,470) Tj T* ET
+.4 .443137 .490196 rg
+BT /F2 7.2 Tf 8.64 TL ET
+BT 1 0 0 1 57 518.8 Tm (TOTAL EMPLOYEES) Tj T* ET
+1 1 1 rg
+.847059 .866667 .886275 RG
+.6 w
+n 178.5 497 122.5 78 re B*
+.905882 .435294 .317647 rg
+n 178.5 571 122.5 4 re f*
+.137255 .223529 .356863 rg
+BT /F2 20.5 Tf 24.6 TL ET
+BT 1 0 0 1 189.5 541.5 Tm (237) Tj T* ET
+.4 .443137 .490196 rg
+BT /F2 7.2 Tf 8.64 TL ET
+BT 1 0 0 1 189.5 518.8 Tm (EMPLOYEES LEFT) Tj T* ET
+1 1 1 rg
+.847059 .866667 .886275 RG
+.6 w
+n 311 497 122.5 78 re B*
+.164706 .615686 .560784 rg
+n 311 571 122.5 4 re f*
+.137255 .223529 .356863 rg
+BT /F2 20.5 Tf 24.6 TL ET
+BT 1 0 0 1 322 541.5 Tm (1,233) Tj T* ET
+.4 .443137 .490196 rg
+BT /F2 7.2 Tf 8.64 TL ET
+BT 1 0 0 1 322 518.8 Tm (EMPLOYEES STAYED) Tj T* ET
+1 1 1 rg
+.847059 .866667 .886275 RG
+.6 w
+n 443.5 497 122.5 78 re B*
+.913725 .768627 .415686 rg
+n 443.5 571 122.5 4 re f*
+.137255 .223529 .356863 rg
+BT /F2 20.5 Tf 24.6 TL ET
+BT 1 0 0 1 454.5 541.5 Tm (16.12%) Tj T* ET
+.4 .443137 .490196 rg
+BT /F2 7.2 Tf 8.64 TL ET
+BT 1 0 0 1 454.5 518.8 Tm (ATTRITION RATE) Tj T* ET
+.933333 .945098 .960784 rg
+n 46 453 520 23 re f*
+.905882 .435294 .317647 rg
+n 46 453 3 23 re f*
+.137255 .223529 .356863 rg
+BT /F2 8.3 Tf 9.96 TL ET
+BT 1 0 0 1 58 462.3 Tm (EMPLOYEE OUTCOME MIX) Tj T* ET
+.905882 .435294 .317647 rg
+BT /F2 8.4 Tf 10.08 TL ET
+BT 1 0 0 1 48 435.6 Tm (LEFT  |  237) Tj T* ET
+.164706 .615686 .560784 rg
+BT /F2 8.4 Tf 10.08 TL ET
+BT 1 0 0 1 186 435.6 Tm (STAYED  |  1,233) Tj T* ET
+.905882 .435294 .317647 rg
+n 46 404 83.83673 17 re f*
+.164706 .615686 .560784 rg
+n 129.8367 404 436.1633 17 re f*
+.4 .443137 .490196 rg
+BT /F1 8.1 Tf 9.72 TL ET
+BT 1 0 0 1 46 386.9 Tm (Segment length shows the share of all 1,470 employees.) Tj T* ET
+.933333 .945098 .960784 rg
+n 46 342 520 23 re f*
+.164706 .615686 .560784 rg
+n 46 342 3 23 re f*
+.137255 .223529 .356863 rg
+BT /F2 8.3 Tf 9.96 TL ET
+BT 1 0 0 1 58 351.3 Tm (SOURCE-FILE VALIDATION) Tj T* ET
+.137255 .223529 .356863 rg
+n 46 308 520 24 re f*
+1 1 1 rg
+BT /F2 7.4 Tf 8.88 TL ET
+BT 1 0 0 1 58 318.1 Tm (CHECK) Tj T* ET
+1 1 1 rg
+BT /F2 7.4 Tf 8.88 TL ET
+BT 1 0 0 1 325 318.1 Tm (RESULT) Tj T* ET
+1 1 1 rg
+BT /F2 7.4 Tf 8.88 TL ET
+BT 1 0 0 1 524.4 318.1 Tm (STATUS) Tj T* ET
+1 1 1 rg
+n 46 288 520 20 re f*
+.847059 .866667 .886275 RG
+.45 w
+n 46 288 m 566 288 l S
+.14902 .196078 .258824 rg
+BT /F1 8.2 Tf 9.84 TL ET
+BT 1 0 0 1 58 294.7 Tm (Original dataset) Tj T* ET
+.14902 .196078 .258824 rg
+BT /F1 8.2 Tf 9.84 TL ET
+BT 1 0 0 1 325 294.7 Tm (1,470 rows x 35 columns) Tj T* ET
+.164706 .615686 .560784 rg
+n 516 294.5 7 7 re f*
+.164706 .615686 .560784 rg
+BT /F2 7.7 Tf 9.24 TL ET
+BT 1 0 0 1 533.0329 295.2 Tm (PASS) Tj T* ET
+.980392 .976471 .964706 rg
+n 46 268 520 20 re f*
+.847059 .866667 .886275 RG
+.45 w
+n 46 268 m 566 268 l S
+.14902 .196078 .258824 rg
+BT /F1 8.2 Tf 9.84 TL ET
+BT 1 0 0 1 58 274.7 Tm (Missing values across dataset) Tj T* ET
+.14902 .196078 .258824 rg
+BT /F1 8.2 Tf 9.84 TL ET
+BT 1 0 0 1 325 274.7 Tm (0) Tj T* ET
+.164706 .615686 .560784 rg
+n 516 274.5 7 7 re f*
+.164706 .615686 .560784 rg
+BT /F2 7.7 Tf 9.24 TL ET
+BT 1 0 0 1 533.0329 275.2 Tm (PASS) Tj T* ET
+1 1 1 rg
+n 46 248 520 20 re f*
+.847059 .866667 .886275 RG
+.45 w
+n 46 248 m 566 248 l S
+.14902 .196078 .258824 rg
+BT /F1 8.2 Tf 9.84 TL ET
+BT 1 0 0 1 58 254.7 Tm (Duplicate rows) Tj T* ET
+.14902 .196078 .258824 rg
+BT /F1 8.2 Tf 9.84 TL ET
+BT 1 0 0 1 325 254.7 Tm (0) Tj T* ET
+.164706 .615686 .560784 rg
+n 516 254.5 7 7 re f*
+.164706 .615686 .560784 rg
+BT /F2 7.7 Tf 9.24 TL ET
+BT 1 0 0 1 533.0329 255.2 Tm (PASS) Tj T* ET
+.980392 .976471 .964706 rg
+n 46 228 520 20 re f*
+.847059 .866667 .886275 RG
+.45 w
+n 46 228 m 566 228 l S
+.14902 .196078 .258824 rg
+BT /F1 8.2 Tf 9.84 TL ET
+BT 1 0 0 1 58 234.7 Tm (Unique Employee IDs) Tj T* ET
+.14902 .196078 .258824 rg
+BT /F1 8.2 Tf 9.84 TL ET
+BT 1 0 0 1 325 234.7 Tm (1,470 of 1,470) Tj T* ET
+.164706 .615686 .560784 rg
+n 516 234.5 7 7 re f*
+.164706 .615686 .560784 rg
+BT /F2 7.7 Tf 9.24 TL ET
+BT 1 0 0 1 533.0329 235.2 Tm (PASS) Tj T* ET
+1 1 1 rg
+n 46 208 520 20 re f*
+.847059 .866667 .886275 RG
+.45 w
+n 46 208 m 566 208 l S
+.14902 .196078 .258824 rg
+BT /F1 8.2 Tf 9.84 TL ET
+BT 1 0 0 1 58 214.7 Tm (Missing Employee IDs) Tj T* ET
+.14902 .196078 .258824 rg
+BT /F1 8.2 Tf 9.84 TL ET
+BT 1 0 0 1 325 214.7 Tm (0) Tj T* ET
+.164706 .615686 .560784 rg
+n 516 214.5 7 7 re f*
+.164706 .615686 .560784 rg
+BT /F2 7.7 Tf 9.24 TL ET
+BT 1 0 0 1 533.0329 215.2 Tm (PASS) Tj T* ET
+.980392 .976471 .964706 rg
+n 46 188 520 20 re f*
+.847059 .866667 .886275 RG
+.45 w
+n 46 188 m 566 188 l S
+.14902 .196078 .258824 rg
+BT /F1 8.2 Tf 9.84 TL ET
+BT 1 0 0 1 58 194.7 Tm (Missing Attrition values) Tj T* ET
+.14902 .196078 .258824 rg
+BT /F1 8.2 Tf 9.84 TL ET
+BT 1 0 0 1 325 194.7 Tm (0) Tj T* ET
+.164706 .615686 .560784 rg
+n 516 194.5 7 7 re f*
+.164706 .615686 .560784 rg
+BT /F2 7.7 Tf 9.24 TL ET
+BT 1 0 0 1 533.0329 195.2 Tm (PASS) Tj T* ET
+1 1 1 rg
+n 46 168 520 20 re f*
+.847059 .866667 .886275 RG
+.45 w
+n 46 168 m 566 168 l S
+.14902 .196078 .258824 rg
+BT /F1 8.2 Tf 9.84 TL ET
+BT 1 0 0 1 58 174.7 Tm (Invalid Attrition values) Tj T* ET
+.14902 .196078 .258824 rg
+BT /F1 8.2 Tf 9.84 TL ET
+BT 1 0 0 1 325 174.7 Tm (0) Tj T* ET
+.164706 .615686 .560784 rg
+n 516 174.5 7 7 re f*
+.164706 .615686 .560784 rg
+BT /F2 7.7 Tf 9.24 TL ET
+BT 1 0 0 1 533.0329 175.2 Tm (PASS) Tj T* ET
+.980392 .976471 .964706 rg
+n 46 148 520 20 re f*
+.847059 .866667 .886275 RG
+.45 w
+n 46 148 m 566 148 l S
+.14902 .196078 .258824 rg
+BT /F1 8.2 Tf 9.84 TL ET
+BT 1 0 0 1 58 154.7 Tm (Missing Department values) Tj T* ET
+.14902 .196078 .258824 rg
+BT /F1 8.2 Tf 9.84 TL ET
+BT 1 0 0 1 325 154.7 Tm (0) Tj T* ET
+.164706 .615686 .560784 rg
+n 516 154.5 7 7 re f*
+.164706 .615686 .560784 rg
+BT /F2 7.7 Tf 9.24 TL ET
+BT 1 0 0 1 533.0329 155.2 Tm (PASS) Tj T* ET
+.917647 .956863 .945098 rg
+n 46 73 520 59 re f*
+.164706 .615686 .560784 rg
+n 46 73 4 59 re f*
+.164706 .615686 .560784 rg
+BT /F2 7.4 Tf 8.88 TL ET
+BT 1 0 0 1 61 114.6 Tm (RECORDS RETAINED) Tj T* ET
+q
+1 0 0 1 61 94.5 cm
+q
+.14902 .196078 .258824 rg
+BT 1 0 0 1 0 2.3 Tm /F1 8.2 Tf 10.5 TL (The original CSV is kept unchanged. No employee rows were removed during cleaning.) Tj T* ET
+Q
+Q
+.847059 .866667 .886275 RG
+.65 w
+n 46 34 m 566 34 l S
+.4 .443137 .490196 rg
+BT /F2 7.1 Tf 8.52 TL ET
+BT 1 0 0 1 46 18.9 Tm (EMPLOYEE ATTRITION ANALYSIS  /  DATA QUALITY) Tj T* ET
+.137255 .223529 .356863 rg
+BT /F2 7.4 Tf 8.88 TL ET
+BT 1 0 0 1 539.2564 18.6 Tm (01  /  02) Tj T* ET
+ 
+
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.980392 0.976471 0.964706 rg
+n
+519 10 48 18 re
+f*
+0.137255 0.223529 0.356863 rg
+BT
+/F2-0 7.4 Tf
+8.88 TL
+ET
+BT
+1 0 0 1 539.2564 16 Tm
+(01  \057  03) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/Contents 11 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F2-0 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+11 0 obj
+<<
+/Length 7328
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.980392 .976471 .964706 rg
+n 0 0 612 792 re f*
+.164706 .615686 .560784 rg
+BT /F2 7.8 Tf 9.36 TL ET
+BT 1 0 0 1 46 757.2 Tm (QUALITY REVIEW  /  02) Tj T* ET
+.137255 .223529 .356863 rg
+BT /F2 22 Tf 26.4 TL ET
+BT 1 0 0 1 46 727 Tm (Preparation and review) Tj T* ET
+.933333 .945098 .960784 rg
+n 46 691 520 23 re f*
+.137255 .223529 .356863 rg
+n 46 691 3 23 re f*
+.137255 .223529 .356863 rg
+BT /F2 8.3 Tf 9.96 TL ET
+BT 1 0 0 1 58 700.3 Tm (DATASET TRANSFORMATION) Tj T* ET
+1 1 1 rg
+.847059 .866667 .886275 RG
+.6 w
+n 46 627 254 56 re B*
+.4 .443137 .490196 rg
+BT /F2 7.2 Tf 8.64 TL ET
+BT 1 0 0 1 58 666.8 Tm (ORIGINAL) Tj T* ET
+.137255 .223529 .356863 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 58 644 Tm (1,470 rows  x  35 columns) Tj T* ET
+1 1 1 rg
+.847059 .866667 .886275 RG
+.6 w
+n 312 627 254 56 re B*
+.4 .443137 .490196 rg
+BT /F2 7.2 Tf 8.64 TL ET
+BT 1 0 0 1 324 666.8 Tm (CLEANED DATASET) Tj T* ET
+.137255 .223529 .356863 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 324 644 Tm (1,470 rows  x  37 columns) Tj T* ET
+q
+1 0 0 1 46 607.5 cm
+q
+.14902 .196078 .258824 rg
+BT 1 0 0 1 0 2.3 Tm /F1 8.2 Tf 10.5 TL (The analytical copy retains all employee records; three constant fields are removed and five derived grouping fields are added.) Tj T* ET
+Q
+Q
+.933333 .945098 .960784 rg
+n 46 570 248 23 re f*
+.164706 .615686 .560784 rg
+n 46 570 3 23 re f*
+.137255 .223529 .356863 rg
+BT /F2 8.3 Tf 9.96 TL ET
+BT 1 0 0 1 58 579.3 Tm (DEPARTMENT SIZES) Tj T* ET
+.933333 .945098 .960784 rg
+n 310 570 256 23 re f*
+.913725 .768627 .415686 rg
+n 310 570 3 23 re f*
+.137255 .223529 .356863 rg
+BT /F2 8.3 Tf 9.96 TL ET
+BT 1 0 0 1 322 579.3 Tm (MONTHLY INCOME SCREEN) Tj T* ET
+.137255 .223529 .356863 rg
+n 46 543 248 20 re f*
+1 1 1 rg
+BT /F2 7.1 Tf 8.52 TL ET
+BT 1 0 0 1 56 550.7 Tm (DEPARTMENT) Tj T* ET
+1 1 1 rg
+BT /F2 7.1 Tf 8.52 TL ET
+BT 1 0 0 1 239.8096 550.7 Tm (EMPLOYEES) Tj T* ET
+1 1 1 rg
+n 46 521 248 22 re f*
+.847059 .866667 .886275 RG
+.45 w
+n 46 521 m 294 521 l S
+.14902 .196078 .258824 rg
+BT /F1 8.1 Tf 9.72 TL ET
+BT 1 0 0 1 56 529.5 Tm (Human Resources) Tj T* ET
+.137255 .223529 .356863 rg
+BT /F2 8.1 Tf 9.72 TL ET
+BT 1 0 0 1 274.9928 529.5 Tm (63) Tj T* ET
+.980392 .976471 .964706 rg
+n 46 499 248 22 re f*
+.847059 .866667 .886275 RG
+.45 w
+n 46 499 m 294 499 l S
+.14902 .196078 .258824 rg
+BT /F1 8.1 Tf 9.72 TL ET
+BT 1 0 0 1 56 507.5 Tm (Research & Development) Tj T* ET
+.137255 .223529 .356863 rg
+BT /F2 8.1 Tf 9.72 TL ET
+BT 1 0 0 1 270.4892 507.5 Tm (961) Tj T* ET
+1 1 1 rg
+n 46 477 248 22 re f*
+.847059 .866667 .886275 RG
+.45 w
+n 46 477 m 294 477 l S
+.14902 .196078 .258824 rg
+BT /F1 8.1 Tf 9.72 TL ET
+BT 1 0 0 1 56 485.5 Tm (Sales) Tj T* ET
+.137255 .223529 .356863 rg
+BT /F2 8.1 Tf 9.72 TL ET
+BT 1 0 0 1 270.4892 485.5 Tm (446) Tj T* ET
+.4 .443137 .490196 rg
+BT /F1 7.3 Tf 8.76 TL ET
+BT 1 0 0 1 47 464.7 Tm (Smallest: 63 employees; no single-employee department.) Tj T* ET
+.984314 .956863 .87451 rg
+n 310 449 256 114 re f*
+.913725 .768627 .415686 rg
+n 310 449 4 114 re f*
+.137255 .223529 .356863 rg
+BT /F2 7.2 Tf 8.64 TL ET
+BT 1 0 0 1 323 546.8 Tm (IQR OUTLIERS) Tj T* ET
+.137255 .223529 .356863 rg
+BT /F2 27 Tf 32.4 TL ET
+BT 1 0 0 1 323 511 Tm (114) Tj T* ET
+.4 .443137 .490196 rg
+BT /F1 7.8 Tf 9.36 TL ET
+BT 1 0 0 1 323 498.2 Tm (rows flagged) Tj T* ET
+.85098 .776471 .505882 RG
+.7 w
+n 400 551 m 400 498 l S
+.137255 .223529 .356863 rg
+BT /F2 8.2 Tf 9.84 TL ET
+BT 1 0 0 1 412 541.8 Tm (IQR fences) Tj T* ET
+.14902 .196078 .258824 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 412 524 Tm (Lower  -5,291) Tj T* ET
+.14902 .196078 .258824 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 412 508 Tm (Upper  16,581) Tj T* ET
+q
+1 0 0 1 323 456.5 cm
+q
+.14902 .196078 .258824 rg
+BT 1 0 0 1 0 23.3 Tm /F1 8.2 Tf 10.5 TL (Observed income range: 1,009-19,999 dataset units. All) Tj T* (flagged rows were retained for review; an IQR flag alone does) Tj T* (not establish an error. Currency is unspecified.) Tj T* ET
+Q
+Q
+.933333 .945098 .960784 rg
+n 46 414 520 23 re f*
+.164706 .615686 .560784 rg
+n 46 414 3 23 re f*
+.137255 .223529 .356863 rg
+BT /F2 8.3 Tf 9.96 TL ET
+BT 1 0 0 1 58 423.3 Tm (CLEANING DECISIONS) Tj T* ET
+1 1 1 rg
+.847059 .866667 .886275 RG
+.6 w
+n 46 302 248 105 re B*
+1 1 1 rg
+.847059 .866667 .886275 RG
+.6 w
+n 310 302 256 105 re B*
+.4 .443137 .490196 rg
+BT /F2 7.3 Tf 8.76 TL ET
+BT 1 0 0 1 58 389.7 Tm (CONSTANT COLUMNS REMOVED  |  3) Tj T* ET
+q
+1 0 0 1 58 339.8 cm
+q
+BT 1 0 0 1 0 28 Tm 12.4 TL /F1 9.2 Tf .14902 .196078 .258824 rg (EmployeeCount) Tj  T* (Over18) Tj  T* (StandardHours) Tj T* ET
+Q
+Q
+.4 .443137 .490196 rg
+BT /F2 7.3 Tf 8.76 TL ET
+BT 1 0 0 1 322 389.7 Tm (DERIVED COLUMNS ADDED  |  5) Tj T* ET
+q
+1 0 0 1 322 345.5 cm
+q
+BT 1 0 0 1 0 23.3 Tm 10.5 TL /F1 8.2 Tf .14902 .196078 .258824 rg (Tenure_Group | Salary_Group | Age_Group) Tj  T* (Current_Role_Group) Tj  T* (Promotion_Wait_Group) Tj T* ET
+Q
+Q
+.4 .443137 .490196 rg
+BT /F1 7.2 Tf 8.64 TL ET
+BT 1 0 0 1 322 316.8 Tm (Tenure and salary groups are ordered for comparison.) Tj T* ET
+.933333 .945098 .960784 rg
+n 46 260 520 23 re f*
+.164706 .615686 .560784 rg
+n 46 260 3 23 re f*
+.137255 .223529 .356863 rg
+BT /F2 8.3 Tf 9.96 TL ET
+BT 1 0 0 1 58 269.3 Tm (VALIDATION CONTROLS) Tj T* ET
+q
+1 0 0 1 47 213.8 cm
+q
+.14902 .196078 .258824 rg
+BT 1 0 0 1 0 28 Tm /F1 9.2 Tf 12.4 TL (On future inputs, the cleaning script stops when it finds missing cells, duplicate rows, missing or duplicated employee IDs,) Tj T* (Attrition or OverTime labels outside Yes/No, or negative YearsAtCompany or MonthlyIncome values. It does not guess how to) Tj T* (repair these issues.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47 178.5 cm
+q
+BT 1 0 0 1 0 23.3 Tm 10.5 TL /F2 8.2 Tf .14902 .196078 .258824 rg (PROJECT STATUS) Tj /F1 8.2 Tf ( - Python data cleaning and EDA completed. Oracle SQL table creation, data import, validation queries and analytical) Tj T* (views successfully executed. Power BI dashboard developed with KPI cards, department and gender slicers, attrition analysis charts and) Tj T* (Department -) Tj (> Job Role drill-down.) Tj T* ET
+Q
+Q
+.933333 .945098 .960784 rg
+n 46 151 520 23 re f*
+.905882 .435294 .317647 rg
+n 46 151 3 23 re f*
+.137255 .223529 .356863 rg
+BT /F2 8.3 Tf 9.96 TL ET
+BT 1 0 0 1 58 160.3 Tm (PROJECT CONCLUSION) Tj T* ET
+.933333 .945098 .960784 rg
+n 46 57 520 87 re f*
+.905882 .435294 .317647 rg
+n 46 57 4 87 re f*
+q
+1 0 0 1 61 82 cm
+q
+.14902 .196078 .258824 rg
+BT 1 0 0 1 0 40.85 Tm /F1 9.15 Tf 12.5 TL (Python and Oracle SQL produced consistent results from the validated employee dataset. The analysis identified higher) Tj T* (observed attrition rates among employees with shorter tenure, employees working overtime, lower salary groups and) Tj T* (Sales Representatives. These findings can help HR identify areas requiring further investigation. The observed) Tj T* (relationships should not be interpreted as proof of causation.) Tj T* ET
+Q
+Q
+.847059 .866667 .886275 RG
+.65 w
+n 46 34 m 566 34 l S
+.4 .443137 .490196 rg
+BT /F2 7.1 Tf 8.52 TL ET
+BT 1 0 0 1 46 18.9 Tm (EMPLOYEE ATTRITION ANALYSIS  /  DATA QUALITY) Tj T* ET
+.137255 .223529 .356863 rg
+BT /F2 7.4 Tf 8.88 TL ET
+BT 1 0 0 1 539.2564 18.6 Tm (02  /  02) Tj T* ET
+ 
+
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.980392 0.976471 0.964706 rg
+n
+519 10 48 18 re
+f*
+0.137255 0.223529 0.356863 rg
+BT
+/F2-0 7.4 Tf
+8.88 TL
+ET
+BT
+1 0 0 1 539.2564 16 Tm
+(02  \057  03) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+12 0 obj
+<<
+/Annots [ 13 0 R ]
+/Contents 14 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 15 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057tanishqch25\057mployee\137Attrition\055\137Analysis)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 58 247 340.869 273 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 970
+>>
+stream
+Gatm9?#uH"'Re<2\;tK=]']g8/:A`QM6o_m,S,1C&B.11_#dBPJ)@kr(m8Vke&mW-Ekfm_k?]!%]U8YhXT<<KkhS"%*9%,ULH#hU+c*=XVlB/F&C4@:bOEH&.O\Z,EpKgR`C5D7KuN^"@D_,(!o[BTmK!ntBdHr(`KbRR8f\n?GXO8r#t-9.C8^CUG0N1>!/QQQg]c[oDJ3o"E6nf>8(>8%r0QfE3Z(KKj#)3&oS5,W`nuA35,J<CJ3a>;a<*Uc@=S+kiZA_=)h2Z1?E`<B-cQu#d%GRhR'I$Mok%4jdM2Vj0!dShEq&[2[B$U5'>/1nNQLFAQqD]`k+jPWUpCuFHr6-o`!#JG+s(<e1'B>L'V5fP]0kfkRj'Gplr5#pD4W03'NJ0MjUUEeSRec.P'db/IJUl)HJ\X`?C6dF/#fG+:0r4ai0%!"S,sLn&ANE#?1X8sC5F=4U#%lJ4n:5)CZ4*'n_i@1U0oaJL@I6L4N9;,=Id;d>2]^uWK#[Y7!D@J6:hQ?0kh!-_#bVkUEd!:4=q?cM%U\I,]!7*W!GllIF)j!=n&Md<Zb,Qo`mn\%mXeQ+TET+N2&?)@j'PMb_cI18?KGOOX=SHHpRPT^d<)]3)9%G>5j3SZImHh8\+_K!!R$("R&]]#(eZp7F7bHS?BbZ'qj4.cn:nu3;WUY5WcJMi"ejf%i<@i5W,.(TM*qsY!,#[n.6$n+?j=smPbM<PtEr=EEUn_l>*TtP1@bC1RT!D?JSF=>B8EObOas@cS&)7oQ^KrN[CY'L!?n@"fsuqM$*+t?RqNC:"g$?CI$5[,36C6pG?0D2-;M1f]Me4>\/1A7nO7a1RZS4[&TcOT\-'N[;;0WNndo@%hO+)dCEh`&W9W^jpVZG(Rsg+5W&>Y1,(Iu7Obj>%*+Dp!.GnX@2t:tc0K9d:@7AO'koY=*Cok<0t:=!#L*Ve7pS,l:+C'n.QW^Ml8L6&qa(~>
+endstream
+endobj
+15 0 obj
+<<
+/F1 16 0 R
+/F2 17 0 R
+>>
+endobj
+16 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+17 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 18
+0000000000 65535 f 
+0000000015 00000 n 
+0000000144 00000 n 
+0000000217 00000 n 
+0000000266 00000 n 
+0000000511 00000 n 
+0000008197 00000 n 
+0000008304 00000 n 
+0000008411 00000 n 
+0000008523 00000 n 
+0000008635 00000 n 
+0000008882 00000 n 
+0000016263 00000 n 
+0000016474 00000 n 
+0000016695 00000 n 
+0000017757 00000 n 
+0000017801 00000 n 
+0000017909 00000 n 
+trailer
+<<
+/Size 18
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+18022
+%%EOF
