@@ -24,6 +24,12 @@ An exploratory HR analytics project examining employee attrition in the IBM HR A
 16. [Project Limitations](#16-project-limitations)
 17. [Author Information](#17-author-information)
 
+## 🎥 Project Demo
+
+Watch the complete demonstration of the Employee Attrition Analysis project:
+
+[▶ Watch Project Demo](https://drive.google.com/file/d/1sSXYmP6lFV6Fx_vLU7vSIjEEo0-v7WGo/view?usp=sharing)
+
 ## 1. Project Overview
 
 This project analyzes the recorded attrition outcome for 1,470 employee records. Python notebook analysis explores attrition across workforce groups, Oracle SQL files define the `EMPLOYEES` table and contain analysis, validation and view statements, and the Power BI file presents interactive dashboard visuals.
